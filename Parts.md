@@ -7,3 +7,4 @@
 * Aluminum Lazy Susan 120, Turntable Bearing
 * DC to DC Buck Converter LM2596, [datasheet](https://www.ti.com/lit/ds/symlink/lm2596.pdf?ts=1736198235602&ref_url=https%253A%252F%252Fwww.mouser.com%252F)
 * [DRV8833 Stepper Driver](https://www.adafruit.com/product/3297), [datasheet](https://cdn-learn.adafruit.com/assets/assets/000/039/902/original/drv8833.pdf?1488941266)
+* [dish reflector structure by vadymostanin](https://www.thingiverse.com/thing:4588615/files)
