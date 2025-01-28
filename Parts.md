@@ -8,3 +8,9 @@
 * DC to DC Buck Converter LM2596, [datasheet](https://www.ti.com/lit/ds/symlink/lm2596.pdf?ts=1736198235602&ref_url=https%253A%252F%252Fwww.mouser.com%252F)
 * [DRV8833 Stepper Driver](https://www.adafruit.com/product/3297), [datasheet](https://cdn-learn.adafruit.com/assets/assets/000/039/902/original/drv8833.pdf?1488941266)
 * [dish reflector structure by vadymostanin](https://www.thingiverse.com/thing:4588615/files)
+
+
+
+> What is the RTL-SDRs sample rate?
+
+> The maximum sample rate is 3.2 MS/s (mega samples per second). However, the RTL-SDR is unstable at this rate and may drop samples. The maximum sample rate that does not drop samples is 2.56 MS/s, however some people have had luck with 2.8MS/s and 3.2 MS/s working well on some USB 3.0 ports.
