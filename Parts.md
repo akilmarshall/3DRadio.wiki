@@ -9,6 +9,7 @@
 * [DRV8833 Stepper Driver](https://www.adafruit.com/product/3297), [datasheet](https://cdn-learn.adafruit.com/assets/assets/000/039/902/original/drv8833.pdf?1488941266)
 * [dish reflector structure by vadymostanin](https://www.thingiverse.com/thing:4588615/files)
 
+https://osmocom.org/projects/rtl-sdr/wiki
 
 
 > What is the RTL-SDRs sample rate?
