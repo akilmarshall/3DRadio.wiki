@@ -12,6 +12,3 @@
 > What is the RTL-SDRs sample rate?
 
 > The maximum sample rate is 3.2 MS/s (mega samples per second). However, the RTL-SDR is unstable at this rate and may drop samples. The maximum sample rate that does not drop samples is 2.56 MS/s, however some people have had luck with 2.8MS/s and 3.2 MS/s working well on some USB 3.0 ports.
-
-
-https://osmocom.org/projects/rtl-sdr/wiki
